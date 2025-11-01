@@ -151,7 +151,7 @@ function TravelMap() {
       const response = await axios.post(`${BACKEND_URL}/generate`, formData);
       const { csv, kml, message } = response.data;
 
-      const csvResponse = await axios.get(`${BACKEND_URL}/maps/${csv}`);
+      const csvResponse = await axios.get(`${BACKEND_URL}/map/${csv}`);
       const parsedMarkers = parseCSV(csvResponse.data);
       
       const newMarkers = parsedMarkers
@@ -251,9 +251,9 @@ function TravelMap() {
           <motion.div initial="hidden" animate="visible" exit="exit" variants={animationVariants} className="text-center p-4 mb-4 text-sm text-green-700 bg-green-100 rounded-lg">
             {success.message}
             <div className="mt-2 font-semibold">
-              <a href={`${BACKEND_URL}/maps/${success.csv}`} target="_blank" rel="noopener noreferrer" className="text-indigo-600 hover:underline">📄 CSV herunterladen</a>
+              <a href={`${BACKEND_URL}/map/${success.csv}`} target="_blank" rel="noopener noreferrer" className="text-indigo-600 hover:underline">📄 CSV herunterladen</a>
               <span className="mx-2">|</span>
-              <a href={`${BACKEND_URL}/maps/${success.kml}`} target="_blank" rel="noopener noreferrer" className="text-indigo-600 hover:underline">🗺️ KML herunterladen</a>
+              <a href={`${BACKEND_URL}/map/${success.kml}`} target="_blank" rel="noopener noreferrer" className="text-indigo-600 hover:underline">🗺️ KML herunterladen</a>
             </div>
           </motion.div>
         )}

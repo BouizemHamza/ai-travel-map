@@ -4,23 +4,22 @@ import json
 import shutil
 from fastapi import FastAPI, Form, HTTPException
 from fastapi.middleware.cors import CORSMiddleware
-from fastapi.staticfiles import StaticFiles
+from fastapi.responses import FileResponse
 
 app = FastAPI()
 
 # CORS-Middleware für die React-Anwendung hinzufügen
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["http://localhost:3000"],  # React-App-URL
+    allow_origins=["*"],  # Allow all origins
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
 )
 
-# Maps-Verzeichnis erstellen und als statischen Pfad bereitstellen
+# Maps-Verzeichnis erstellen
 maps_dir = os.path.join(os.path.dirname(__file__), "maps")
 os.makedirs(maps_dir, exist_ok=True)
-app.mount("/maps", StaticFiles(directory=maps_dir), name="maps")
 
 CATEGORY_TRANSLATION = {
   "Essen & Trinken": "Food & Drink",
@@ -124,6 +123,12 @@ async def generate(
         # Generic error for the user to not expose implementation details
         raise HTTPException(status_code=500, detail={"error": "Ein unerwarteter interner Fehler ist aufgetreten. Bitte versuchen Sie es später erneut."})
 
+@app.get("/map/{filename}")
+async def get_map_file(filename: str):
+    file_path = os.path.join(maps_dir, filename)
+    if os.path.exists(file_path):
+        return FileResponse(file_path)
+    return {"error": "File not found"}
 
 @app.get("/")
 def read_root():
