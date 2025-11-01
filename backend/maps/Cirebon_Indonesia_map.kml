@@ -1,0 +1,215 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2">
+    <Document id="1">
+        <Placemark id="3">
+            <name>Shopping &amp; Markets Spot 1</name>
+            <description>A nice place in Cirebon, Indonesia</description>
+            <Point id="2">
+                <coordinates>135.3676,67.92216,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="5">
+            <name>Food &amp; Drink Spot 2</name>
+            <description>A nice place in Cirebon, Indonesia</description>
+            <Point id="4">
+                <coordinates>135.919158,26.920334,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="7">
+            <name>Nature &amp; Viewpoints Spot 3</name>
+            <description>A nice place in Cirebon, Indonesia</description>
+            <Point id="6">
+                <coordinates>-120.26907,-23.773033,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="9">
+            <name>Nature &amp; Viewpoints Spot 4</name>
+            <description>A nice place in Cirebon, Indonesia</description>
+            <Point id="8">
+                <coordinates>120.838778,43.439359,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="11">
+            <name>Experiences &amp; Activities Spot 5</name>
+            <description>A nice place in Cirebon, Indonesia</description>
+            <Point id="10">
+                <coordinates>86.559973,69.710409,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="13">
+            <name>Shopping &amp; Markets Spot 6</name>
+            <description>A nice place in Cirebon, Indonesia</description>
+            <Point id="12">
+                <coordinates>-134.735596,-45.499473,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="15">
+            <name>Experiences &amp; Activities Spot 7</name>
+            <description>A nice place in Cirebon, Indonesia</description>
+            <Point id="14">
+                <coordinates>108.231931,71.386246,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="17">
+            <name>Nature &amp; Viewpoints Spot 8</name>
+            <description>A nice place in Cirebon, Indonesia</description>
+            <Point id="16">
+                <coordinates>137.304999,-15.165231,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="19">
+            <name>Experiences &amp; Activities Spot 9</name>
+            <description>A nice place in Cirebon, Indonesia</description>
+            <Point id="18">
+                <coordinates>-47.942755,42.739909,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="21">
+            <name>Food &amp; Drink Spot 10</name>
+            <description>A nice place in Cirebon, Indonesia</description>
+            <Point id="20">
+                <coordinates>81.051363,-72.205153,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="23">
+            <name>Shopping &amp; Markets Spot 11</name>
+            <description>A nice place in Cirebon, Indonesia</description>
+            <Point id="22">
+                <coordinates>-95.556503,-42.095449,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="25">
+            <name>Shopping &amp; Markets Spot 12</name>
+            <description>A nice place in Cirebon, Indonesia</description>
+            <Point id="24">
+                <coordinates>-3.210665,-18.239131,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="27">
+            <name>Food &amp; Drink Spot 13</name>
+            <description>A nice place in Cirebon, Indonesia</description>
+            <Point id="26">
+                <coordinates>-99.397829,-42.440101,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="29">
+            <name>Experiences &amp; Activities Spot 14</name>
+            <description>A nice place in Cirebon, Indonesia</description>
+            <Point id="28">
+                <coordinates>15.079773,-1.736324,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="31">
+            <name>Nature &amp; Viewpoints Spot 15</name>
+            <description>A nice place in Cirebon, Indonesia</description>
+            <Point id="30">
+                <coordinates>-42.531191,-35.226884,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="33">
+            <name>Shopping &amp; Markets Spot 16</name>
+            <description>A nice place in Cirebon, Indonesia</description>
+            <Point id="32">
+                <coordinates>-71.936814,13.926964,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="35">
+            <name>Experiences &amp; Activities Spot 17</name>
+            <description>A nice place in Cirebon, Indonesia</description>
+            <Point id="34">
+                <coordinates>-131.699034,9.231902,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="37">
+            <name>Food &amp; Drink Spot 18</name>
+            <description>A nice place in Cirebon, Indonesia</description>
+            <Point id="36">
+                <coordinates>-60.551664,21.131129,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="39">
+            <name>Shopping &amp; Markets Spot 19</name>
+            <description>A nice place in Cirebon, Indonesia</description>
+            <Point id="38">
+                <coordinates>92.74911,-82.685482,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="41">
+            <name>Culture &amp; Heritage Spot 20</name>
+            <description>A nice place in Cirebon, Indonesia</description>
+            <Point id="40">
+                <coordinates>-63.872564,-37.14738,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="43">
+            <name>Shopping &amp; Markets Spot 21</name>
+            <description>A nice place in Cirebon, Indonesia</description>
+            <Point id="42">
+                <coordinates>62.262004,-40.724648,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="45">
+            <name>Culture &amp; Heritage Spot 22</name>
+            <description>A nice place in Cirebon, Indonesia</description>
+            <Point id="44">
+                <coordinates>115.30585,89.345678,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="47">
+            <name>Culture &amp; Heritage Spot 23</name>
+            <description>A nice place in Cirebon, Indonesia</description>
+            <Point id="46">
+                <coordinates>79.150947,-50.575985,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="49">
+            <name>Shopping &amp; Markets Spot 24</name>
+            <description>A nice place in Cirebon, Indonesia</description>
+            <Point id="48">
+                <coordinates>-179.224379,70.548436,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="51">
+            <name>Accommodation Spot 25</name>
+            <description>A nice place in Cirebon, Indonesia</description>
+            <Point id="50">
+                <coordinates>-164.788503,-4.198332,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="53">
+            <name>Food &amp; Drink Spot 26</name>
+            <description>A nice place in Cirebon, Indonesia</description>
+            <Point id="52">
+                <coordinates>155.941656,33.493553,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="55">
+            <name>Nature &amp; Viewpoints Spot 27</name>
+            <description>A nice place in Cirebon, Indonesia</description>
+            <Point id="54">
+                <coordinates>177.624108,-77.917097,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="57">
+            <name>Nature &amp; Viewpoints Spot 28</name>
+            <description>A nice place in Cirebon, Indonesia</description>
+            <Point id="56">
+                <coordinates>178.943531,-77.928317,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="59">
+            <name>Nature &amp; Viewpoints Spot 29</name>
+            <description>A nice place in Cirebon, Indonesia</description>
+            <Point id="58">
+                <coordinates>135.543376,-19.345483,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="61">
+            <name>Shopping &amp; Markets Spot 30</name>
+            <description>A nice place in Cirebon, Indonesia</description>
+            <Point id="60">
+                <coordinates>110.092352,-75.938436,0.0</coordinates>
+            </Point>
+        </Placemark>
+    </Document>
+</kml>

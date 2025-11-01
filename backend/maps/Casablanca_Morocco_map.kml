@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2">
+    <Document id="1">
+        <Placemark id="3">
+            <name>Nature &amp; Viewpoints Spot 1</name>
+            <description>A nice place in Casablanca, Morocco</description>
+            <Point id="2">
+                <coordinates>116.227189,-27.065906,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="5">
+            <name>Food &amp; Drink Spot 2</name>
+            <description>A nice place in Casablanca, Morocco</description>
+            <Point id="4">
+                <coordinates>2.133621,86.333339,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="7">
+            <name>Shopping &amp; Markets Spot 3</name>
+            <description>A nice place in Casablanca, Morocco</description>
+            <Point id="6">
+                <coordinates>126.043289,-77.344457,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="9">
+            <name>Food &amp; Drink Spot 4</name>
+            <description>A nice place in Casablanca, Morocco</description>
+            <Point id="8">
+                <coordinates>11.125598,-35.963396,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="11">
+            <name>Nature &amp; Viewpoints Spot 5</name>
+            <description>A nice place in Casablanca, Morocco</description>
+            <Point id="10">
+                <coordinates>140.500109,-69.639488,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="13">
+            <name>Nature &amp; Viewpoints Spot 6</name>
+            <description>A nice place in Casablanca, Morocco</description>
+            <Point id="12">
+                <coordinates>-135.281494,-63.680536,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="15">
+            <name>Food &amp; Drink Spot 7</name>
+            <description>A nice place in Casablanca, Morocco</description>
+            <Point id="14">
+                <coordinates>-96.171176,51.148221,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="17">
+            <name>Nature &amp; Viewpoints Spot 8</name>
+            <description>A nice place in Casablanca, Morocco</description>
+            <Point id="16">
+                <coordinates>-172.645511,-14.106916,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="19">
+            <name>Shopping &amp; Markets Spot 9</name>
+            <description>A nice place in Casablanca, Morocco</description>
+            <Point id="18">
+                <coordinates>48.89074,48.838566,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="21">
+            <name>Experiences &amp; Activities Spot 10</name>
+            <description>A nice place in Casablanca, Morocco</description>
+            <Point id="20">
+                <coordinates>49.765217,54.868616,0.0</coordinates>
+            </Point>
+        </Placemark>
+    </Document>
+</kml>
